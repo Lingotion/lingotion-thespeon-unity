@@ -2,16 +2,21 @@
 <div align="center">
 
 ![](./Documentation~/data/lingotion_icon_ios_01_small.png)
-  
+
+[![Latest release](https://img.shields.io/github/v/release/Lingotion/lingotion-thespeon-unity?sort=semver&style=flat)](https://github.com/Lingotion/lingotion-thespeon-unity/releases/latest)
+<a target="_blank" href="https://discord.gg/9f2HFyu5gF"><img src="https://dcbadge.limes.pink/api/server/https://discord.gg/9f2HFyu5gF?style=flat" alt="Join our Discord server" /></a>
+
 </div>
 
-<a target="_blank" href="https://discord.gg/9f2HFyu5gF"><img src="https://dcbadge.limes.pink/api/server/https://discord.gg/9f2HFyu5gF" alt="Join our Discord server" /></a>
+**Capture the Art of Acting!**
 
+**Lingotion Thespeon** is an acting engine that puts real actors in your game, using licensed clones. It captures how a line is performed, not just the sound of a voice, and performs it in real time on the player’s device.
 
-**Lingotion Thespeon** is an on-device AI engine designed to generate real-time character acting and voiceovers.
-The package runs entirely offline on the player’s device, eliminating cloud costs and network dependencies.
+This package brings Thespeon to Unity 6. Your characters deliver their lines with emotion while the game runs, fully offline on GPU or CPU, with no cloud costs or per-line fees.
 
-This is version 2.1.0 of Lingotion Thespeon, and we appreciate any and all feedback on the package and its use. [Get in touch with the Lingotion developers and Thespeon users on our discord](https://discord.gg/9f2HFyu5gF)!
+Every character is a licensed clone of a real actor’s performance. Our actors keep control of their performances and earn royalties when their characters are used. Thespeon is built on derivative machine learning, not generative AI: it does not invent a new voice, it derives each line from the actor’s licensed performances.
+
+We appreciate any and all feedback on the package and its use. [Get in touch with the Lingotion developers and Thespeon users on our discord](https://discord.gg/9f2HFyu5gF)!
 
 [Please report any encountered issues to the Issues page](https://github.com/Lingotion/lingotion-thespeon-unity/issues) or in the Support section of the [Lingotion Discord](https://discord.gg/9f2HFyu5gF).
 
@@ -27,17 +32,17 @@ This is version 2.1.0 of Lingotion Thespeon, and we appreciate any and all feedb
 
 # Features
 
-* Fully on-device, no usage cost, no internet connection required
-* Real-time generation both on GPU and CPU
-* Ethical and legally safe models, voice actors are compensated
-* Syncing in-game events with generated audio
+* Runs on the player’s device, fully offline: no servers, no cloud costs, no per-line fees
+* Real-time performances on GPU or CPU
+* Real actors who are licensed, keep control of their performances, and earn royalties when their characters are used
+* Syncing in-game events with the performance
 * Support for 33 emotions, with more on the way
 * Mixing and blending emotions over time
 * Tunable speed and loudness parameters
 * Custom pronunciation support with IPA notation
 * Number and ordinal pronunciation
 * PC, Mac and mobile platforms supported, with more coming soon
-* In-editor generation for quick prototyping
+* In-editor performances for quick prototyping
 * Tunable configuration for different performance contexts
 
 # Getting started
@@ -81,6 +86,10 @@ once you activate a license key.
 
 See [What Thespeon reports before you sign up](./Documentation~/get-started-unity.md#what-thespeon-reports-before-you-sign-up)
 for the exact contents.
+
+# How this repository is made
+This repository is published from Lingotion's internal development repository by our release pipeline. Each release lands here as one commit with its own tag, and documentation fixes can land between releases. Anything changed here directly is replaced by the next release, so we can't accept pull requests in this repository. Please report issues on the [Issues page](https://github.com/Lingotion/lingotion-thespeon-unity/issues) or in the Support section of the [Lingotion Discord](https://discord.gg/9f2HFyu5gF) instead.
+
 
 # License
 ![License](https://img.shields.io/badge/license-Custom-blue.svg)
